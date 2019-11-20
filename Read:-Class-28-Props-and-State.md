@@ -13,3 +13,15 @@ class Welcome extends React.Component {
   }
 }
 ## Difference between functional and class components
+- A __functional__ component is just a plain JS function which accepts props as an argument and returns a React element.
+- A __class__ component requires you to extend from React.Component and create a render function which returns a React element. 
+- If you need a state in your component you will either need to create a class component or you lift the state up to the parent component and pass it down the functional component via props. 
+
+# Handling Events 
+- React events are named using camelCase, rather than lowercase.
+- With JSX you pass a function as the event handler, rather than a string.
+- You cannot return `false` to prevent default behavior in React. You must call `preventDefault` explicitly.
+
+# Forms 
+- In React, mutable state is typically kept in the state property of components, and only updated with `setState()`.
+- The React component that renders a form also controls what happens in that form on subsequent user input. An input form element whose value is controlled by React in this way is called a "controlled component". 
