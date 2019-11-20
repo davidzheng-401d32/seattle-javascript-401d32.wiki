@@ -12,6 +12,8 @@ class Welcome extends React.Component {
     return <h1>Hello, David</h1>;
   }
 }
+```
+
 ## Difference between functional and class components
 - A __functional__ component is just a plain JS function which accepts props as an argument and returns a React element.
 - A __class__ component requires you to extend from React.Component and create a render function which returns a React element. 
