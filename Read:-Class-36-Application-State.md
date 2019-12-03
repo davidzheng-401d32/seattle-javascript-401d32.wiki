@@ -14,5 +14,5 @@ In Redux terms, the money you spend is your `state`. So, your reducer knows what
 
 The three pivotal elements to any Redux application are the `store`, the `reducer`, and an `action`.
 
-# Testing Redux using Jest and Enzyme 
+
 
